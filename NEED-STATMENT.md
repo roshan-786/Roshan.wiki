@@ -1,0 +1,1 @@
+*An automated production line consists of a series of workstations connected by a transfer system to move parts between the stations.Machinery and motor components are usually made by this process. In many cases, multiple operations are required to completely shape the part.
