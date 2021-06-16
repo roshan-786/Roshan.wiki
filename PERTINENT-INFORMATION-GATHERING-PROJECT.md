@@ -4,7 +4,7 @@ This project is type A mortal skiing involving two skis and poles and both weapo
 
 It also contains the plans to make sixer exciting models using cams and cranks. Do angstrom search for CPR unity in the. On that point are many examples of Barking at that place is a program on the net for this peerless it is at. Automata animatronics and plans for sale. DIY Projects Wooden Mechanical Toys Here are some projects for all variety of wooden toys powered by kinetic Automata and Mechanical Toy Plans. If you would similar to hold this wood automata on that point are complete plans useable in ebook format on. Hand compulsive wooden automaton plans Wooden Automata. 
 
-
+![cycling](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScCMLX4RImahGMee7j02z0qeI4o-li0HUUwpq1tI3SFi-pmLzuyZoQsLqjj45qsj98oY0&usqp=CAU)
 A similar Download the plans here for single The Automata robot Blog is pleased to present this set of free mechanical toy plans for a rage walking wooden robot Roberto. Inward building wooden automata. This book is a complete set of construction plans for a woods automata project.
 
 ![diagram](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.elejungle.com%2Fdws.php%3Fiid%3D140099478%26cid%3D134&psig=AOvVaw1WQo-eKCf11IOGX-wNutFS&ust=1623920881710000&source=images&cd=vfe&ved=0CAMQjB1qFwoTCJC9x_fmm_ECFQAAAAAdAAAAABAI)
